@@ -1,6 +1,6 @@
 # Hi, I'm Georgi 👋
 
-### Front-End Developer | JavaScript | React | TypeScript
+### Junior Full-Stack Developer | JavaScript | React | TypeScript
 
 I'm a developer focused on building modern web applications with
 JavaScript, React and TypeScript.
@@ -9,11 +9,15 @@ JavaScript, React and TypeScript.
 💻 Building real-world web applications
 🎯 Looking for opportunities to grow as a developer
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies & Tools
 
-- JavaScript  - TypeScript  - React
-- HTML5  - CSS3  - Node.js
-- REST APIs
+Frontend: HTML, CSS, JavaScript, React, TypeScript
+
+Styling: CSS, Tailwind CSS
+
+Backend: Node.js, Express.js
+
+Tools: GitHub, VS Code
 
 ## 🚀 Featured Projects
 
