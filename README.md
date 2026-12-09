@@ -36,7 +36,8 @@ A single-page application demonstrating modern JavaScript development.
 
 [JS Applications](https://softuni.bg/Certificates/Details/223602/b5339fa3) &nbsp;&nbsp;·&nbsp;&nbsp;
 [ReactJS](https://softuni.bg/Certificates/Details/241487/67551ad4) &nbsp;&nbsp;·&nbsp;&nbsp;
-[JS Back-End](https://softuni.bg/Certificates/Details/249179/b9eedb82)
+[JS Back-End](https://softuni.bg/Certificates/Details/249179/b9eedb82) &nbsp;&nbsp;·&nbsp;&nbsp;
+[TypeScript](https://softuni.bg/Certificates/Details/264475/745bc8a3) 
 
 [HTML & CSS](https://softuni.bg/Certificates/Details/262756/48bfef77) &nbsp;&nbsp;·&nbsp;&nbsp;
 [PostgreSQL](https://softuni.bg/Certificates/Details/263036/c169c0e8)
