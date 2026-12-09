@@ -17,6 +17,9 @@ JavaScript, React and TypeScript.
 
 ## 🚀 Featured Projects
 
+### WonderPlaces
+React application
+
 ### Lost-Paws
 A React-based project
 
