@@ -11,13 +11,13 @@ JavaScript, React and TypeScript.
 
 ## 🛠️ Technologies & Tools
 
-Frontend: HTML, CSS, JavaScript, React, TypeScript
+- Frontend: HTML, CSS, JavaScript, React, TypeScript
 
-Styling: CSS, Tailwind CSS
+- Styling: CSS, Tailwind CSS
 
-Backend: Node.js, Express.js
+- Backend: Node.js, Express.js
 
-Tools: GitHub, VS Code
+- Tools: GitHub, VS Code
 
 ## 🚀 Featured Projects
 
