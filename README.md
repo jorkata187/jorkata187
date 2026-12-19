@@ -21,13 +21,13 @@ JavaScript, React and TypeScript.
 
 ## 🚀 Featured Projects
 
-### WonderPlaces
+### [WonderPlace](https://github.com/jorkata187/WonderPlace)
 React application
 
-### Lost-Paws
+### [Lost-Paws](https://github.com/jorkata187/Lost-Paws)
 A React-based project
 
-### Movie Magic
+### [Movie Magic](https://github.com/jorkata187/movie-magic-jan-2026)
 A web application built with JavaScript and backend technologies.
 
 ### JS Single Page App
